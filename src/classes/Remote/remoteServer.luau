@@ -67,7 +67,7 @@ function RemoteServer._setup<A..., B...>(self: PrivateRemote<A..., B...>)
 		if not attribute.OnServerInvoke or player.Parent ~= Players then
 			return
 		end
-		local values = { attribute.OnServerInvoke(...) }
+		local values = { attribute.OnServerInvoke(player, ...) }
 		self._event:FireClient(player, attribute.GUID, threadIndex + 128, table.unpack(values))
 	end
 
