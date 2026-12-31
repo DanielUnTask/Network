@@ -23,6 +23,14 @@ Add it to the `wally.toml` of your game and run `wally install`. Signal is insta
 Network = "danieluntask/network@0.0.9"
 ```
 
+## Without Wally
+
+1. Download `NetworkPackage.rbxm` from [the latest release](https://github.com/DanielUnTask/Network/releases/latest).
+2. In Studio, right-click `ReplicatedStorage`, choose **Insert from File** and select it.
+
+It is a `Packages` folder with Network, Signal and their types. If you already have one, move `Network` and the contents
+of `_Index` into yours.
+
 ## From the repository
 
 1. Add Signal to the `wally.toml` of your game and run `wally install`:

@@ -33,7 +33,8 @@ const coins = Remotes.GetCoins:CallSync()
 > Version 0.0.9 is a complete rewrite. Nothing from 0.0.8 and earlier works the same: `Network.server()`, `:Get()` and
 > channels no longer exist. Read the [guide](docs/guide/1-introduction.md) before you update.
 
-[Wally package](https://wally.run/package/danieluntask/network?version=0.0.9)
+[Wally package](https://wally.run/package/danieluntask/network?version=0.0.9) |
+[Download for Studio](https://github.com/DanielUnTask/Network/releases/latest)
 
 ## Documentation
 

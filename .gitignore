@@ -4,3 +4,6 @@ Packages/
 /*.lock
 !/wally.lock
 sourcemap.json
+
+# Files of the GitHub release
+/release/
