@@ -1,6 +1,6 @@
 {
-  "name": "network",
-  "tree": {
-    "$path": "src"
-  }
+	"name": "Network",
+	"tree": {
+		"$path": "src"
+	}
 }

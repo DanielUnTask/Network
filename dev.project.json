@@ -1,0 +1,29 @@
+{
+	"name": "NetworkDev",
+	"tree": {
+		"$className": "DataModel",
+		"ReplicatedStorage": {
+			"Packages": {
+				"$path": "Packages",
+				"Network": {
+					"$path": "src"
+				}
+			},
+			"Shared": {
+				"$path": "tests/shared"
+			}
+		},
+		"ServerScriptService": {
+			"Tests": {
+				"$path": "tests/server"
+			}
+		},
+		"StarterPlayer": {
+			"StarterPlayerScripts": {
+				"Tests": {
+					"$path": "tests/client"
+				}
+			}
+		}
+	}
+}

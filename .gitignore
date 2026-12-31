@@ -1,10 +1,6 @@
-# Project place file
-/Network.rbxlx
-
-# Roblox Studio lock files
-/*.rbxlx.lock
-/*.rbxl.lock
-
-# Workspace
-sourcemap.json
 Packages/
+/*.rbxl
+/*.rbxlx
+/*.lock
+!/wally.lock
+sourcemap.json

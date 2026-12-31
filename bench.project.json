@@ -1,0 +1,37 @@
+{
+	"name": "NetworkBench",
+	"tree": {
+		"$className": "DataModel",
+		"Workspace": {
+			"$properties": {
+				"SignalBehavior": "Deferred"
+			}
+		},
+		"ReplicatedStorage": {
+			"Packages": {
+				"$path": "Packages",
+				"Network": {
+					"$path": "src"
+				}
+			},
+			"BenchPackages": {
+				"$path": "bench/Packages"
+			},
+			"Shared": {
+				"$path": "bench/shared"
+			}
+		},
+		"ServerScriptService": {
+			"Bench": {
+				"$path": "bench/server"
+			}
+		},
+		"StarterPlayer": {
+			"StarterPlayerScripts": {
+				"Bench": {
+					"$path": "bench/client"
+				}
+			}
+		}
+	}
+}

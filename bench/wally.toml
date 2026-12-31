@@ -1,0 +1,12 @@
+[package]
+name = "danieluntask/network-bench"
+version = "0.1.0"
+registry = "https://github.com/UpliftGames/wally-index"
+realm = "shared"
+private = true
+
+[dependencies]
+Warp = "imezx/warp@=1.1.0-pre8"
+# elitriare/bytenet-max@1.0.0 cannot be required, a file has the wrong name.
+# This is the same code with that file renamed
+ByteNetMax = "elentium/bytenet-max@=1.0.1"
