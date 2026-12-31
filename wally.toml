@@ -6,8 +6,20 @@ version = "0.0.9"
 authors = ["DanielUnTask"]
 registry = "https://github.com/UpliftGames/wally-index"
 realm = "shared"
-exclude = ["**"]
-include = ["src", "src/**", "default.project.json", "wally.lock", "wally.toml", "LICENSE", "README.md"]
+exclude = [
+	"bench",
+	"bench/**",
+	"tests",
+	"tests/**",
+	"docs",
+	"docs/**",
+	"bench.project.json",
+	"dev.project.json",
+	"rokit.toml",
+	"selene.toml",
+	".luaurc",
+	".gitignore",
+]
 
 [dependencies]
 Signal = "danieluntask/signal@0.1.10"
